@@ -1,8 +1,0 @@
-streamlit==1.66.1
-pandas
-openpyxl
-gspread>=6.0
-Authlib>=1.3
-pillow
-httpx>=0.27
-vl-convert-python>=1.6
